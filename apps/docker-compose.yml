@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_USER: fitmind
+      POSTGRES_PASSWORD: fitmind123
+      POSTGRES_DB: fitmind
+    ports:
+      - "5432:5432"
